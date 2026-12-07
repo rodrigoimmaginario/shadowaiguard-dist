@@ -1,0 +1,926 @@
+{
+  "schemaVersion": 1,
+  "listVersion": "2026.12.07-1",
+  "updatedAt": "2026-12-07T00:00:00Z",
+  "providers": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "website": "https://openai.com",
+      "services": [
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT",
+          "category": "chat",
+          "domains": [
+            "chatgpt.com",
+            "chat.openai.com",
+            "oaiusercontent.com"
+          ]
+        },
+        {
+          "id": "openai-api",
+          "name": "OpenAI API (inclui Codex CLI)",
+          "category": "api",
+          "domains": [
+            "api.openai.com"
+          ]
+        },
+        {
+          "id": "openai-platform",
+          "name": "OpenAI Platform",
+          "category": "platform",
+          "domains": [
+            "platform.openai.com"
+          ]
+        },
+        {
+          "id": "sora",
+          "name": "Sora",
+          "category": "video",
+          "domains": [
+            "sora.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "website": "https://www.anthropic.com",
+      "services": [
+        {
+          "id": "claude",
+          "name": "Claude (web/desktop)",
+          "category": "chat",
+          "domains": [
+            "claude.ai",
+            "claude.com"
+          ]
+        },
+        {
+          "id": "anthropic-api",
+          "name": "Anthropic API (inclui Claude Code)",
+          "category": "api",
+          "domains": [
+            "api.anthropic.com"
+          ]
+        },
+        {
+          "id": "anthropic-console",
+          "name": "Anthropic Console",
+          "category": "platform",
+          "domains": [
+            "console.anthropic.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "website": "https://ai.google",
+      "services": [
+        {
+          "id": "gemini",
+          "name": "Gemini",
+          "category": "chat",
+          "domains": [
+            "gemini.google.com"
+          ]
+        },
+        {
+          "id": "gemini-api",
+          "name": "Gemini API",
+          "category": "api",
+          "domains": [
+            "generativelanguage.googleapis.com"
+          ]
+        },
+        {
+          "id": "ai-studio",
+          "name": "Google AI Studio",
+          "category": "platform",
+          "domains": [
+            "aistudio.google.com"
+          ]
+        },
+        {
+          "id": "notebooklm",
+          "name": "NotebookLM",
+          "category": "productivity",
+          "domains": [
+            "notebooklm.google.com"
+          ]
+        },
+        {
+          "id": "vertex-ai",
+          "name": "Vertex AI",
+          "category": "api",
+          "domains": [
+            "aiplatform.googleapis.com"
+          ],
+          "notes": "Endpoints regionais usam label prefixado (ex.: us-central1-aiplatform.googleapis.com) e nÃ£o casam por sufixo; cobertura completa depende de heurÃ­stica por IP (fase futura)."
+        }
+      ]
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "website": "https://www.microsoft.com",
+      "services": [
+        {
+          "id": "copilot",
+          "name": "Microsoft Copilot",
+          "category": "chat",
+          "domains": [
+            "copilot.microsoft.com",
+            "copilot.cloud.microsoft"
+          ],
+          "notes": "Frequentemente sancionado; empresas podem suprimir via override local."
+        },
+        {
+          "id": "azure-openai",
+          "name": "Azure OpenAI Service",
+          "category": "api",
+          "domains": [
+            "openai.azure.com",
+            "cognitiveservices.azure.com"
+          ],
+          "notes": "SubdomÃ­nios sÃ£o por cliente (recurso.openai.azure.com); o suffix match cobre todos. Pode representar uso sancionado da prÃ³pria empresa."
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "website": "https://github.com/features/copilot",
+      "services": [
+        {
+          "id": "github-copilot",
+          "name": "GitHub Copilot",
+          "category": "code-assistant",
+          "domains": [
+            "githubcopilot.com",
+            "api.githubcopilot.com",
+            "copilot-proxy.githubusercontent.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xai",
+      "name": "xAI",
+      "website": "https://x.ai",
+      "services": [
+        {
+          "id": "grok",
+          "name": "Grok",
+          "category": "chat",
+          "domains": [
+            "grok.com"
+          ]
+        },
+        {
+          "id": "xai-api",
+          "name": "xAI API",
+          "category": "api",
+          "domains": [
+            "api.x.ai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "website": "https://www.deepseek.com",
+      "services": [
+        {
+          "id": "deepseek-chat",
+          "name": "DeepSeek Chat",
+          "category": "chat",
+          "domains": [
+            "chat.deepseek.com"
+          ]
+        },
+        {
+          "id": "deepseek-api",
+          "name": "DeepSeek API",
+          "category": "api",
+          "domains": [
+            "api.deepseek.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "website": "https://mistral.ai",
+      "services": [
+        {
+          "id": "le-chat",
+          "name": "Le Chat",
+          "category": "chat",
+          "domains": [
+            "chat.mistral.ai"
+          ]
+        },
+        {
+          "id": "mistral-api",
+          "name": "Mistral API",
+          "category": "api",
+          "domains": [
+            "api.mistral.ai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meta",
+      "name": "Meta",
+      "website": "https://www.meta.ai",
+      "services": [
+        {
+          "id": "meta-ai",
+          "name": "Meta AI",
+          "category": "chat",
+          "domains": [
+            "meta.ai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "website": "https://www.perplexity.ai",
+      "services": [
+        {
+          "id": "perplexity-search",
+          "name": "Perplexity",
+          "category": "search",
+          "domains": [
+            "perplexity.ai"
+          ]
+        },
+        {
+          "id": "perplexity-api",
+          "name": "Perplexity API",
+          "category": "api",
+          "domains": [
+            "api.perplexity.ai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "website": "https://cohere.com",
+      "services": [
+        {
+          "id": "cohere-api",
+          "name": "Cohere API",
+          "category": "api",
+          "domains": [
+            "api.cohere.com",
+            "api.cohere.ai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "website": "https://groq.com",
+      "services": [
+        {
+          "id": "groq-chat",
+          "name": "Groq Chat",
+          "category": "chat",
+          "domains": [
+            "chat.groq.com"
+          ]
+        },
+        {
+          "id": "groq-api",
+          "name": "Groq API",
+          "category": "api",
+          "domains": [
+            "api.groq.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hugging-face",
+      "name": "Hugging Face",
+      "website": "https://huggingface.co",
+      "services": [
+        {
+          "id": "hugging-face-hub",
+          "name": "Hugging Face (Hub, Inference, HuggingChat)",
+          "category": "platform",
+          "domains": [
+            "huggingface.co"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "website": "https://openrouter.ai",
+      "services": [
+        {
+          "id": "openrouter-api",
+          "name": "OpenRouter",
+          "category": "api",
+          "domains": [
+            "openrouter.ai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "together-ai",
+      "name": "Together AI",
+      "website": "https://www.together.ai",
+      "services": [
+        {
+          "id": "together-api",
+          "name": "Together AI API",
+          "category": "api",
+          "domains": [
+            "api.together.xyz",
+            "together.ai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor (Anysphere)",
+      "website": "https://cursor.com",
+      "services": [
+        {
+          "id": "cursor-editor",
+          "name": "Cursor",
+          "category": "code-assistant",
+          "domains": [
+            "cursor.com",
+            "cursor.sh"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "windsurf",
+      "name": "Windsurf (Codeium)",
+      "website": "https://windsurf.com",
+      "services": [
+        {
+          "id": "windsurf-editor",
+          "name": "Windsurf",
+          "category": "code-assistant",
+          "domains": [
+            "windsurf.com",
+            "codeium.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poe",
+      "name": "Poe (Quora)",
+      "website": "https://poe.com",
+      "services": [
+        {
+          "id": "poe-chat",
+          "name": "Poe",
+          "category": "chat",
+          "domains": [
+            "poe.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "character-ai",
+      "name": "Character.AI",
+      "website": "https://character.ai",
+      "services": [
+        {
+          "id": "character-chat",
+          "name": "Character.AI",
+          "category": "chat",
+          "domains": [
+            "character.ai",
+            "c.ai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "midjourney",
+      "name": "Midjourney",
+      "website": "https://www.midjourney.com",
+      "services": [
+        {
+          "id": "midjourney-image",
+          "name": "Midjourney",
+          "category": "image",
+          "domains": [
+            "midjourney.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stability-ai",
+      "name": "Stability AI",
+      "website": "https://stability.ai",
+      "services": [
+        {
+          "id": "stability-api",
+          "name": "Stability AI (Stable Diffusion)",
+          "category": "image",
+          "domains": [
+            "stability.ai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "website": "https://elevenlabs.io",
+      "services": [
+        {
+          "id": "elevenlabs-audio",
+          "name": "ElevenLabs",
+          "category": "audio",
+          "domains": [
+            "elevenlabs.io"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suno",
+      "name": "Suno",
+      "website": "https://suno.com",
+      "services": [
+        {
+          "id": "suno-audio",
+          "name": "Suno",
+          "category": "audio",
+          "domains": [
+            "suno.com",
+            "suno.ai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "replicate",
+      "name": "Replicate",
+      "website": "https://replicate.com",
+      "services": [
+        {
+          "id": "replicate-platform",
+          "name": "Replicate",
+          "category": "platform",
+          "domains": [
+            "replicate.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alibaba",
+      "name": "Alibaba (Qwen)",
+      "website": "https://chat.qwen.ai",
+      "services": [
+        {
+          "id": "qwen-chat",
+          "name": "Qwen Chat",
+          "category": "chat",
+          "domains": [
+            "chat.qwen.ai",
+            "qwen.ai"
+          ]
+        },
+        {
+          "id": "qwen-api",
+          "name": "Model Studio / DashScope API",
+          "category": "api",
+          "domains": [
+            "dashscope.aliyuncs.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moonshot",
+      "name": "Moonshot AI (Kimi)",
+      "website": "https://kimi.com",
+      "services": [
+        {
+          "id": "kimi-chat",
+          "name": "Kimi",
+          "category": "chat",
+          "domains": [
+            "kimi.com",
+            "kimi.moonshot.cn"
+          ]
+        },
+        {
+          "id": "moonshot-api",
+          "name": "Moonshot API",
+          "category": "api",
+          "domains": [
+            "api.moonshot.cn",
+            "api.moonshot.ai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zhipu",
+      "name": "Zhipu AI (GLM)",
+      "website": "https://z.ai",
+      "services": [
+        {
+          "id": "glm-chat",
+          "name": "ChatGLM / Z.ai",
+          "category": "chat",
+          "domains": [
+            "chatglm.cn",
+            "z.ai"
+          ]
+        },
+        {
+          "id": "zhipu-api",
+          "name": "Zhipu BigModel API",
+          "category": "api",
+          "domains": [
+            "open.bigmodel.cn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "website": "https://v0.app",
+      "services": [
+        {
+          "id": "v0",
+          "name": "v0",
+          "category": "app-builder",
+          "domains": [
+            "v0.dev",
+            "v0.app"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lovable",
+      "name": "Lovable",
+      "website": "https://lovable.dev",
+      "services": [
+        {
+          "id": "lovable-builder",
+          "name": "Lovable",
+          "category": "app-builder",
+          "domains": [
+            "lovable.dev"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stackblitz",
+      "name": "StackBlitz",
+      "website": "https://bolt.new",
+      "services": [
+        {
+          "id": "bolt",
+          "name": "Bolt",
+          "category": "app-builder",
+          "domains": [
+            "bolt.new"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manus",
+      "name": "Manus",
+      "website": "https://manus.im",
+      "services": [
+        {
+          "id": "manus-agent",
+          "name": "Manus",
+          "category": "productivity",
+          "domains": [
+            "manus.im"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gamma",
+      "name": "Gamma",
+      "website": "https://gamma.app",
+      "services": [
+        {
+          "id": "gamma-slides",
+          "name": "Gamma",
+          "category": "productivity",
+          "domains": [
+            "gamma.app"
+          ]
+        }
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "kind": "local-model",
+      "risk": "medium",
+      "processNames": [
+        "ollama"
+      ],
+      "ports": [
+        11434
+      ],
+      "exePaths": [
+        "*\\ollama.exe",
+        "*\\Ollama\\ollama app.exe"
+      ],
+      "publishers": [
+        "O=OLLAMA INC., L=TORONTO, S=ONTARIO, C=CA"
+      ]
+    },
+    {
+      "id": "lm-studio",
+      "name": "LM Studio",
+      "kind": "local-model",
+      "risk": "medium",
+      "processNames": [
+        "lm studio",
+        "lmstudio"
+      ],
+      "ports": [
+        1234
+      ],
+      "exePaths": [
+        "*\\LM Studio.exe"
+      ],
+      "publishers": [
+        "O=ELEMENT LABS INC., L=BROOKLYN, S=NEW YORK, C=US"
+      ]
+    },
+    {
+      "id": "gpt4all",
+      "name": "GPT4All",
+      "kind": "local-model",
+      "risk": "medium",
+      "processNames": [
+        "gpt4all"
+      ],
+      "exePaths": [
+        "*\\gpt4all.exe"
+      ],
+      "publishers": [
+        "O=NOMIC, INC, L=NEW YORK, S=NEW YORK, C=US"
+      ]
+    },
+    {
+      "id": "msty",
+      "name": "Msty",
+      "kind": "local-model",
+      "risk": "medium",
+      "processNames": [
+        "msty"
+      ]
+    },
+    {
+      "id": "koboldcpp",
+      "name": "KoboldCpp",
+      "kind": "local-model",
+      "risk": "medium",
+      "processNames": [
+        "koboldcpp"
+      ]
+    },
+    {
+      "id": "jan",
+      "name": "Jan",
+      "kind": "local-model",
+      "risk": "medium",
+      "processNames": [
+        "jan.exe"
+      ],
+      "publishers": [
+        "O=JAN AI PTE. LTD., L=SINGAPORE, S=SINGAPORE, C=SG"
+      ]
+    },
+    {
+      "id": "llama-cpp",
+      "name": "llama.cpp (server)",
+      "kind": "local-model",
+      "risk": "medium",
+      "processNames": [
+        "llama-server"
+      ]
+    },
+    {
+      "id": "deepseek-r1-local",
+      "name": "DeepSeek-R1 (local)",
+      "kind": "local-model",
+      "risk": "medium",
+      "runsInside": "ollama",
+      "notes": "Modelo aberto rodando dentro de um runner (Ollama/LM Studio)."
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "kind": "agent-cli",
+      "risk": "high",
+      "commandLine": [
+        "claude-code"
+      ],
+      "domains": [
+        "api.anthropic.com"
+      ]
+    },
+    {
+      "id": "github-copilot-cli",
+      "name": "GitHub Copilot CLI",
+      "kind": "agent-cli",
+      "risk": "high",
+      "commandLine": [
+        "gh copilot",
+        "github-copilot",
+        "copilot-language-server"
+      ],
+      "domains": [
+        "api.githubcopilot.com"
+      ]
+    },
+    {
+      "id": "openai-codex-cli",
+      "name": "OpenAI Codex CLI",
+      "kind": "agent-cli",
+      "risk": "high",
+      "commandLine": [
+        "codex"
+      ],
+      "domains": [
+        "api.openai.com"
+      ]
+    },
+    {
+      "id": "aider",
+      "name": "Aider",
+      "kind": "agent-cli",
+      "risk": "high",
+      "commandLine": [
+        "aider"
+      ]
+    },
+    {
+      "id": "open-interpreter",
+      "name": "Open Interpreter",
+      "kind": "agent-cli",
+      "risk": "high",
+      "commandLine": [
+        "open-interpreter"
+      ]
+    },
+    {
+      "id": "openclaw",
+      "name": "OpenClaw",
+      "kind": "agent-cli",
+      "risk": "high",
+      "processNames": [
+        "openclaw"
+      ]
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "kind": "desktop-app",
+      "risk": "medium",
+      "processNames": [
+        "cursor"
+      ],
+      "domains": [
+        "cursor.com",
+        "cursor.sh"
+      ],
+      "publishers": [
+        "O=ANYSPHERE, INC., L=SAN FRANCISCO, S=CALIFORNIA, C=US"
+      ]
+    }
+  ],
+  "hosts": [
+    {
+      "id": "chrome",
+      "name": "Google Chrome",
+      "role": "browser",
+      "processNames": [
+        "chrome.exe"
+      ]
+    },
+    {
+      "id": "edge",
+      "name": "Microsoft Edge",
+      "role": "browser",
+      "processNames": [
+        "msedge.exe"
+      ]
+    },
+    {
+      "id": "firefox",
+      "name": "Mozilla Firefox",
+      "role": "browser",
+      "processNames": [
+        "firefox.exe"
+      ]
+    },
+    {
+      "id": "brave",
+      "name": "Brave",
+      "role": "browser",
+      "processNames": [
+        "brave.exe"
+      ]
+    },
+    {
+      "id": "opera",
+      "name": "Opera",
+      "role": "browser",
+      "processNames": [
+        "opera.exe"
+      ]
+    },
+    {
+      "id": "word",
+      "name": "Microsoft Word (Copilot)",
+      "role": "sanctioned-app",
+      "processNames": [
+        "winword.exe"
+      ]
+    },
+    {
+      "id": "excel",
+      "name": "Microsoft Excel (Copilot)",
+      "role": "sanctioned-app",
+      "processNames": [
+        "excel.exe"
+      ]
+    },
+    {
+      "id": "powerpoint",
+      "name": "Microsoft PowerPoint (Copilot)",
+      "role": "sanctioned-app",
+      "processNames": [
+        "powerpnt.exe"
+      ]
+    },
+    {
+      "id": "outlook",
+      "name": "Microsoft Outlook (Copilot)",
+      "role": "sanctioned-app",
+      "processNames": [
+        "outlook.exe"
+      ]
+    },
+    {
+      "id": "onenote",
+      "name": "Microsoft OneNote (Copilot)",
+      "role": "sanctioned-app",
+      "processNames": [
+        "onenote.exe"
+      ]
+    },
+    {
+      "id": "teams",
+      "name": "Microsoft Teams (Copilot)",
+      "role": "sanctioned-app",
+      "processNames": [
+        "ms-teams.exe",
+        "teams.exe"
+      ]
+    }
+  ]
+}
